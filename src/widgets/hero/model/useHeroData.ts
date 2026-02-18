@@ -1,0 +1,1 @@
+// useHeroData.ts
